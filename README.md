@@ -18,6 +18,7 @@ Part 2: Convolutional Neural Networks (CNNs)
 - Baseline CNN (2 conv layers + pooling)
 - Enhanced CNN (adds BatchNorm + Dropout)
 - Deeper CNN (3+ conv layers with pooling, BN, dropout)
+
 Performance Metrics used in this project are:
 - Validation Accuracy
 - Test Accuracy
